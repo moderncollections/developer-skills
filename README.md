@@ -13,7 +13,7 @@ Use these [Agent Skills](https://skills.sh/docs/cli) to plan an integration befo
 Review the files above. With the Skills CLI, run this in the project that needs the skills.
 
 ```sh
-npx skills add moderncollections/developer-skills --skill modern-collections-guides --skill modern-collections-sandbox --skill modern-collections-permissions
+npx skills add moderncollections/developer-skills --project --skill modern-collections-guides --skill modern-collections-sandbox --skill modern-collections-permissions
 ```
 
 You can also copy a skill folder into your client's skills directory. The files contain Markdown instructions only. Your client needs access to the [public guides](https://moderncollections.io/mcp.md) or the [fixed example](https://moderncollections.io/sandbox/v1/recovery-estimate.json) to check a live response. Both work without signing in.
